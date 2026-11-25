@@ -1,0 +1,7 @@
+# Motorola Moto G71 5G (corfur) proprietary vendor files
+
+Experimental LineageOS 24.0 bring-up vendor snapshot. Place this repository at `vendor/motorola/corfur`. The corresponding device tree is [JuanDvOS/android_device_motorola_corfur-test](https://github.com/JuanDvOS/android_device_motorola_corfur-test).
+
+Contains 239 proprietary files from the public moto-corfur vendor snapshot at commit `51fc76ed6bbd5d75babb18df6921bd57b10fdce3`, with generated build definitions and the ELF fixups defined by the adapted device tree. Provenance is recorded in `SOURCE.json`. No private device dumps are included.
+
+This is an independent source snapshot. Upstream copyright notices remain in their original files. Compilation, VINTF/SELinux checks, boot and hardware tests remain pending.
