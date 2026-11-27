@@ -238,6 +238,13 @@ PRODUCT_PACKAGES += \
     libtfestriping \
     libundistort_impl \
     libvidhance \
+    libvidhance_active_ois \
+    libvidhance_dmbr \
+    libvidhance_face_stabilizer \
+    libvidhance_fbc \
+    libvidhance_horizon_correction \
+    libvidhance_stabilizer \
+    libvidhance_zoom_stabilization \
     sensors.moto \
     sensors.ssc \
     vendor.goodix.hardware.biometrics.fingerprint@3.0 \

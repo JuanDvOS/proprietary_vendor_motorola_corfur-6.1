@@ -1,14 +1,29 @@
 {
   "target": "vendor/motorola/corfur",
   "target_branch": "lineage-24.0",
-  "status": "experimental bring-up; successful full build recorded on equivalent code; not boot-tested",
+  "status": "candidate restoring original Vidhance plugins; rebuild and video hardware validation pending; prior build recorded separately",
   "source": "https://github.com/moto-corfur/vendor_motorola_corfur",
   "source_commit": "51fc76ed6bbd5d75babb18df6921bd57b10fdce3",
   "device_tree": "https://github.com/JuanDvOS/android_device_motorola_corfur-test",
   "generation": "LineageOS extract-utils 3140b21fc222cc289d6b6816f60b5a9a382690e1; device-only extraction and ELF fixups from adapted device tree",
-  "proprietary_file_count": 239,
+  "proprietary_file_count": 246,
   "private_phone_dump_included": false,
   "history": "Complete upstream Git ancestry through the recorded source_commit is preserved, followed by the corfur bring-up adaptation and subsequent project commits. Original upstream copyright notices remain in their files.",
   "build_report_reference": "https://github.com/JuanDvOS/android_local_manifest_corfur-test/blob/lineage-24.0/validation/build-2026-11-26.json",
-  "history_rewritten_after_recorded_build": true
+  "history_rewritten_after_recorded_build": true,
+  "video_plugin_candidate": {
+    "source_commit": "51fc76ed6bbd5d75babb18df6921bd57b10fdce3",
+    "vidhance_build_id": "3d7d999e5a61371d826bcf8a6a96f528f508b672",
+    "restored_plugins": [
+      "vendor/lib64/libvidhance_active_ois.so",
+      "vendor/lib64/libvidhance_dmbr.so",
+      "vendor/lib64/libvidhance_face_stabilizer.so",
+      "vendor/lib64/libvidhance_fbc.so",
+      "vendor/lib64/libvidhance_horizon_correction.so",
+      "vendor/lib64/libvidhance_stabilizer.so",
+      "vendor/lib64/libvidhance_zoom_stabilization.so"
+    ],
+    "runtime_validation_pending": true,
+    "candidate_not_part_of_original_build_report": true
+  }
 }
