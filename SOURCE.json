@@ -8,5 +8,5 @@
   "generation": "LineageOS extract-utils 3140b21fc222cc289d6b6816f60b5a9a382690e1; device-only extraction and ELF fixups from adapted device tree",
   "proprietary_file_count": 239,
   "private_phone_dump_included": false,
-  "history": "Independent snapshot; upstream commit and original copyright notices retained."
+  "history": "Complete upstream Git ancestry through the recorded source_commit is preserved, followed by the corfur bring-up adaptation and subsequent project commits. Original upstream copyright notices remain in their files."
 }
